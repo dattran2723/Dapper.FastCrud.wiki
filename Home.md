@@ -25,7 +25,7 @@ dbConnection.Insert(newEntity);
 ```
 
 ```c#
-dbConnection.BulkInsert(List<newEntity>);  
+dbConnection.BulkInsert(List<newEntities>);  
 ```
 
 ``newEntity`` will have its properties partially updated with the db generated values on return  
