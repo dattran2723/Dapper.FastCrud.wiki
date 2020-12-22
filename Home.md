@@ -28,7 +28,7 @@ dbConnection.Insert(Entity);
 dbConnection.BulkInsert(List<Entity>);  
 ```
 
-``newEntity`` will have its properties partially updated with the db generated values on return  
+``Entity`` will have its properties partially updated with the db generated values on return  
 
 <a name="select"/>
 
