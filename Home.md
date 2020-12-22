@@ -21,11 +21,11 @@ OrmConfiguration.DefaultDialect = SqlDialect.MsSql|MySql|SqLite|PostgreSql
 ### Insert
 
 ```c#
-dbConnection.Insert(newEntity);  
+dbConnection.Insert(Entity);  
 ```
 
 ```c#
-dbConnection.BulkInsert(List<newEntities>);  
+dbConnection.BulkInsert(List<Entity>);  
 ```
 
 ``newEntity`` will have its properties partially updated with the db generated values on return  
